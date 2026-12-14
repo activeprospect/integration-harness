@@ -10,7 +10,7 @@ on:
 
 jobs:
   publish:
-    uses: activeprospect/github-action-workflows/.github/workflows/release.yml@master
+    uses: PlatformShared/github-action-workflows/.github/workflows/release.yml@master
     with:
       version: ${{ github.event.inputs.version }}
     secrets:
